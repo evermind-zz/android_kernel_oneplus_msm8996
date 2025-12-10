@@ -45,7 +45,7 @@ jobs:
         token: ${{ secrets.GITHUB_TOKEN }}
 
     - name: "things"
-      uses: actions/upload-artifact@v2.2.4
+      uses: actions/upload-artifact@v4
       with:
         name: outputstuff
         path: |
