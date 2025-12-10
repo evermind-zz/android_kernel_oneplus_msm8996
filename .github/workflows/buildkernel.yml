@@ -29,7 +29,7 @@ jobs:
         NAME: ${{ steps.vars.outputs.release_name }}
       with:
         arch: arm64                                   # Specify arch
-        compiler: gcc/9                               # Specify toolchain to use
+        compiler: gcc/10                               # Specify toolchain to use
         defconfig: lineageos_oneplus3_defconfig       # Specify defconfig to use
         extra_make_args: "WERROR=0"
         image: Image.gz-dtb   
